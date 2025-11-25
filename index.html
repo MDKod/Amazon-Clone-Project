@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Clone</title>
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <!-- Logo -->
+      <div class="logo border">
+        <img src="./assets/images/amazon_logo.png" alt="" />
+      </div>
+      <!-- Address -->
+      <div class="address border">
+        <div class="top">Adres</div>
+        <div class="bottom">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Türkiye</span>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="search">
+        <!-- Select -->
+        <select name="" id="">
+          <option selected disabled>Seçiniz</option>
+          <option value=" ">Amazon Depo</option>
+          <option value=" ">Bahçe</option>
+          <option value=" ">Elektronik</option>
+          <option value=" ">Ev ve Yaşam</option>
+          <option value=" ">Kişisel Bakım ve Kozmetik</option>
+          <option value=" ">Oyuncak</option>
+        </select>
+        <!-- Input -->
+        <input type="search" placeholder="Amazon.com.tr araması yapın" />
+        <!-- Button -->
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+      <!-- Nav -en dış kapsayıcı -->
+      <nav>
+        <div class="navigation-item border">
+          <span>Merhaba, Giriş yapın</span>
+          <p>Hesap ve Listeler</p>
+        </div>
+        <div class="navigation-item border">
+          <span>Kategoriler</span>
+          <p>ve Ürünler</p>
+        </div>
+        <div class="navigation-item border">
+          <span>İadeler</span>
+          <p>ve Siparişler</p>
+        </div>
+        <div class="navigation-item navigation-cart border">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span>Sepet</span>
+        </div>
+      </nav>
+    </header>
+    <!--Panel-->
+    <section class="panel">
+      <!--Sol kısım-->
+      <div class="left">
+        <div class="all">
+          <i class="fa-solid fa-bars"></i>
+          <span>Tümü</span>
+        </div>
+        <div class="panel-options">
+          <p>Gülümseten Kasım Fırsatları</p>
+          <p>Çok Satanlar</p>
+          <p>Prime</p>
+          <p>Yeni Çıkanlar</p>
+          <p>Hediye Fikirleri</p>
+        </div>
+      </div>
+      <!--Sol kısım-->
+      <div class="right">
+        <p>Elektronik Alışveriş Fırsatları</p>
+      </div>
+    </section>
+    <!--Hero-->
+    <section class="hero">
+      <p class="hero-text">
+        Amazon.com'dasınız.Ayrıca hızlı yerel teslimatla milyonlarca ürün için
+        Amazon Türkiye'den alışveriş yapabilirsiniz.
+        <a href="#">Amazon.com.tr'ye gitmek için buraya tıklayın.</a>
+      </p>
+    </section>
+    <!--Categories-->
+    <section class="categories">
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>New Toys</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-1.jpg" alt="box-1" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Furniture</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-2.jpg" alt="box-2" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Beauty Picks</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-3.jpg" alt="box-3" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Electronics</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-4.jpg" alt="box-4" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Pet Care</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-5.jpg" alt="box-5" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Women Clothes</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-6.jpg" alt="box-6" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Healthy & Personal Care</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-7.jpg" alt="box-7" />
+        </div>
+        <button>See More</button>
+      </div>
+      <!--Category Card-->
+      <div class="category-box">
+        <h2>Clothes</h2>
+        <div class="category-img">
+          <img src="./assets/images/image-8.jpg" alt="box-8" />
+        </div>
+        <button>See More</button>
+      </div>
+    </section>
+    <!--Discounts-->
+    <h1 class="opportunities">Kaçırılmayacak Fırsatlar</h1>
+    <section class="discounts">
+      <div class="discount-box">
+        <!--İmage-->
+        <div class="image">
+          <img src="./assets/images/1.jpeg" alt="" />
+        </div>
+        <!--Content-->
+        <div class="content">
+          <p>Gülümseten Kasım Fırsatları</p>
+          <p class="title">Ev Aletleri</p>
+        </div>
+        <!--Ribbon-->
+        <div class="ribbon">23%</div>
+      </div>
+      <div class="discount-box">
+        <!--İmage-->
+        <div class="image">
+          <img src="./assets/images/2.jpeg" alt="" />
+        </div>
+        <!--Content-->
+        <div class="content">
+          <p>Gülümseten Kasım Fırsatları</p>
+          <p class="title">Akıllı Süpürgeler</p>
+        </div>
+      </div>
+      <div class="discount-box">
+        <!--İmage-->
+        <div class="image">
+          <img src="./assets/images/3.jpeg" alt="" />
+        </div>
+        <!--Content-->
+        <div class="content">
+          <p>Gülümseten Kasım Fırsatları</p>
+          <p class="title">Ev Aletleri</p>
+        </div>
+      </div>
+      <div class="discount-box">
+        <!--İmage-->
+        <div class="image">
+          <img src="./assets/images/4.jpeg" alt="" />
+        </div>
+        <!--Content-->
+        <div class="content">
+          <p>Gülümseten Kasım Fırsatları</p>
+          <p class="title">Kahve Makineleri</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="#" class="go-top">Başa Dön</a>
+
+    <footer>
+      <div class="footer-box">
+        <h3>Hakkımızda</h3>
+        <ul>
+          <li><a href="#">Kariyer</a></li>
+          <li><a href="#">İletişim</a></li>
+          <li><a href="#">Bigi Toplum Hizmeti</a></li>
+          <li><a href="#">Amazon Science</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Bizimle Para Kazanın</h3>
+        <ul>
+          <li><a href="#">Markanızı Koruyun ve Oluşturun</a></li>
+          <li><a href="#">Amazon'da Satış Yapın</a></li>
+          <li><a href="#">Amazon'a Tedarik</a></li>
+          <li><a href="#">Ürünlerinizin Reklamını Yapın</a></li>
+          <li><a href="#">Amazon ile Dünya Çapında Satış Yapın</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Amazon Ödeme Araçları</h3>
+        <ul>
+          <li><a href="#">Kredi Kartı </a></li>
+          <li><a href="#">Taksitli Ödeme</a></li>
+        </ul>
+      </div>
+      <div class="footer-box">
+        <h3>Size Yardımcı Olalım</h3>
+        <ul>
+          <li>
+            <a href="#">Kargoları Takip Edin ve Siparişleri Görüntüleyin</a>
+          </li>
+          <li><a href="#">Teslimat Ücretleri ve Politikaları</a></li>
+          <li><a href="#">İadeler</a></li>
+          <li><a href="#">Geri Dönüşüm</a></li>
+          <li><a href="#">İade Çağrıları ve Ürün Güvenliği Uyarıları</a></li>
+          <li><a href="#">Amazon Mobil Uygulaması</a></li>
+          <li><a href="#">Müşteri Hizmetleri</a></li>
+          <li><a href="#"> Erişilebilirlik </a></li>
+          <li>
+            <a href="#">Topluluk Kuralları (Yorum Yayınlama Kriterleri)</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
